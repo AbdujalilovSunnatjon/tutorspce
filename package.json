@@ -1,0 +1,24 @@
+{
+  "name": "tutorspace-bot",
+  "version": "1.0.0",
+  "description": "TutorSpace Telegram Bot server",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "worker": "node worker.js",
+    "dev": "node --watch index.js",
+    "dev:worker": "node --watch worker.js",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "dotenv": "^16.0.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "ws": "^8.20.1",
+    "zod": "^4.6.7"
+  }
+}
